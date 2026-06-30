@@ -65,14 +65,7 @@ button:hover {
 }
 
 
-.images {
-    /*display: flex;
-    gap: 20px;*/
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap : 15px ;
-}
-.images div {
+#images div,img {
     background: var(--grey);
     height: 200px;
     width: 200px;
@@ -81,7 +74,7 @@ button:hover {
     border : 3px #3a3636 solid ;
 }
 
-.images div:hover {
+#images div:hover {
     transform: scale(1.1);
     background: #5c5555;
 }
