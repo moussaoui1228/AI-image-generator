@@ -1,0 +1,87 @@
+* {
+    padding: 0px; 
+    margin: 0px;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+:root {
+    --darkgrey: #222 ;
+    --lightgrey: #868383 ;
+    --grey :#464141 ;
+    --hover : #a8a5a5 ;
+}
+
+body {
+    background: #222;
+    color  : white ;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    justify-content: space-around;
+    align-items: center;
+}
+
+h2 {
+    font-size: 40px;
+}
+
+.input {
+    display: flex;
+    gap : 3px ;
+    height: 50px;
+    padding : 2px ;
+    background: var(--darkgrey);
+    box-shadow: #a8a5a5 1px 1px 15px;
+    border-radius: 15px;
+
+}
+
+input {
+    width: 500px;
+    padding : 5px ;
+    border : none ;
+    border-radius: 15px 5px 5px 15px  ;
+    background: var(--grey);
+    color : white ;
+    font-size: 15px;
+
+}
+
+button {
+    border : none ;
+    width : 90px ;
+    background: var(--lightgrey);
+    border-radius:5px 15px 15px 5px ;
+    cursor: pointer;
+    color : white ;
+    font-size: 15px;
+    font-weight: bold;
+
+}
+
+button:hover {
+    background: var(--hover);
+}
+
+
+.images {
+    /*display: flex;
+    gap: 20px;*/
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap : 15px ;
+}
+.images div {
+    background: var(--grey);
+    height: 200px;
+    width: 200px;
+    border-radius: 10px;
+    cursor: pointer;
+    border : 3px #3a3636 solid ;
+}
+
+.images div:hover {
+    transform: scale(1.1);
+    background: #5c5555;
+}
